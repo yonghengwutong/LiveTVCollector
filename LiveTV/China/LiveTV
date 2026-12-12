@@ -3114,12 +3114,6 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "本地址已失效",
-    "type": "失效地址",
-    "url": "https://feiyang.wangdu.site/decrypt.php",
-    "img": "https://cdn.jsdelivr.net/gh/feiyangdigital/testvideo/tg.jpg"
-  },
-  {
     "name": "CCTV-1 综合",
     "type": "央视频道",
     "url": "http://218.13.14.6:60050/tsfile/live/1001_1.m3u8",
@@ -3370,6 +3364,12 @@
     "type": "央视频道",
     "url": "https://0472.org/hls/cgtna.m3u8",
     "img": "https://live.fanmingming.cn/tv/CGTN阿语.png"
+  },
+  {
+    "name": "CCTV17",
+    "type": "央视频道",
+    "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
     "name": "CCTV怀旧剧场",
@@ -4128,12 +4128,6 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "贵州卫视",
-    "type": "卫视频道",
-    "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
     "name": "宁夏卫视",
     "type": "卫视频道",
     "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -4154,7 +4148,7 @@
   {
     "name": "延边卫视",
     "type": "卫视频道",
-    "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+    "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -5970,6 +5964,12 @@
     "img": "https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png"
   },
   {
+    "name": "七龙珠",
+    "type": "动画频道",
+    "url": "https://live.metshop.top/huya/11601966",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "蜡笔小新",
     "type": "动画频道",
     "url": "https://live.metshop.top/bilibili/30837590",
@@ -5982,9 +5982,9 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "海绵宝宝",
+    "name": "名侦探柯南",
     "type": "动画频道",
-    "url": "https://live.metshop.top/douyu/3949681",
+    "url": "https://live.metshop.top/huya/30080236",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -6930,12 +6930,6 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "沈腾电影",
-    "type": "电影频道",
-    "url": "https://live.metshop.top/huya/11601968",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
     "name": "法政先锋",
     "type": "电影频道",
     "url": "https://live.metshop.top/huya/23863804",
@@ -6945,12 +6939,6 @@
     "name": "洗冤录",
     "type": "电影频道",
     "url": "https://live.metshop.top/huya/29465851",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "活佛济公3",
-    "type": "电影频道",
-    "url": "https://live.metshop.top/huya/23903123",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -7782,6 +7770,12 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
+    "name": "活佛济公3",
+    "type": "埋堆堆频道",
+    "url": "https://live.metshop.top/huya/23903123",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "使徒行者",
     "type": "埋堆堆频道",
     "url": "https://live.metshop.top/huya/23734256",
@@ -8544,15 +8538,21 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "平遥新闻综合",
+    "name": "广元公共",
     "type": "地方频道",
-    "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
+    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "广元综合",
+    "type": "地方频道",
+    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
     "name": "广州综合",
     "type": "地方频道",
-    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
+    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -8622,6 +8622,12 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
+    "name": "浙江钱江",
+    "type": "地方频道",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "海宁新闻综合",
     "type": "地方频道",
     "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
@@ -8648,7 +8654,7 @@
   {
     "name": "福建旅游",
     "type": "地方频道",
-    "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -8667,12 +8673,6 @@
     "name": "西峰综合",
     "type": "地方频道",
     "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "诸暨新闻综合",
-    "type": "地方频道",
-    "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -8727,6 +8727,12 @@
     "name": "黑龙江都市",
     "type": "地方频道",
     "url": "https://idclive.hljtv.com:4430/live/dushi_hd.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "龙游生活娱乐",
+    "type": "地方频道",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -9408,21 +9414,9 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "七龙珠",
-    "type": "儿童频道",
-    "url": "https://live.metshop.top/huya/11601966",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
     "name": "中华小当家",
     "type": "儿童频道",
     "url": "https://live.metshop.top/huya/11342413",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "名侦探柯南",
-    "type": "儿童频道",
-    "url": "https://live.metshop.top/huya/30080236",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -9435,6 +9429,12 @@
     "name": "喜羊羊与灰太狼",
     "type": "儿童频道",
     "url": "https://live.metshop.top/huya/23865080",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "海绵宝宝",
+    "type": "儿童频道",
+    "url": "https://live.metshop.top/douyu/3949681",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -9882,6 +9882,12 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
+    "name": "沈腾电影",
+    "type": "虎牙影视",
+    "url": "https://live.metshop.top/huya/11601968",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "BRTV影视",
     "type": "☘️北京频道",
     "url": "https://hsplay-360.v.btime.com/live_btime/btv_sn_20170706_s4/index.m3u8?time=1742954511&sign=5241ba5667bd08639fd195ea9db6da5a",
@@ -9891,18 +9897,6 @@
     "name": "BRTV文艺",
     "type": "☘️北京频道",
     "url": "https://hsplay-360.v.btime.com/live_btime/btv_sn_20170706_s2/index.m3u8?time=1742954441&sign=36eca1b00f7de9e79ecc4449bcaa35d5",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "广元综合",
-    "type": "☘️四川频道",
-    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "广元公共",
-    "type": "☘️四川频道",
-    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
